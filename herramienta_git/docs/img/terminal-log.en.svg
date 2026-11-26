@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 265" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="15">
+  <rect width="900" height="265" rx="10" fill="#1e1e2e"/>
+  <rect width="900" height="36" rx="10" fill="#313244"/><rect y="26" width="900" height="10" fill="#313244"/>
+  <circle cx="22" cy="18" r="6" fill="#f38ba8"/><circle cx="42" cy="18" r="6" fill="#f9e2af"/><circle cx="62" cy="18" r="6" fill="#a6e3a1"/>
+  <text x="450" y="23" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#bac2de">MINGW64:/c/Users/daniel/proyecto — Git Bash</text>
+  <g fill="#cdd6f4" xml:space="preserve">
+    <text x="20" y="64"><tspan fill="#89b4fa">$</tspan> git log --oneline --graph --all</text>
+    <text x="20" y="88"><tspan fill="#f38ba8">*</tspan>   <tspan fill="#f9e2af">a3f9c21</tspan> (<tspan fill="#89dceb">HEAD -&gt; </tspan><tspan fill="#a6e3a1">main</tspan>, <tspan fill="#f38ba8">origin/main</tspan>) Merge branch 'feature/login'</text>
+    <text x="20" y="110"><tspan fill="#f38ba8">|</tspan><tspan fill="#a6e3a1">\</tspan></text>
+    <text x="20" y="132"><tspan fill="#f38ba8">|</tspan> <tspan fill="#a6e3a1">*</tspan> <tspan fill="#f9e2af">7be41d0</tspan> (<tspan fill="#a6e3a1">feature/login</tspan>) feat: validate login form</text>
+    <text x="20" y="154"><tspan fill="#f38ba8">|</tspan> <tspan fill="#a6e3a1">*</tspan> <tspan fill="#f9e2af">52c8e9a</tspan> feat: create login screen</text>
+    <text x="20" y="176"><tspan fill="#f38ba8">*</tspan> <tspan fill="#a6e3a1">|</tspan> <tspan fill="#f9e2af">9d1a7f3</tspan> docs: update README</text>
+    <text x="20" y="198"><tspan fill="#f38ba8">|</tspan><tspan fill="#a6e3a1">/</tspan></text>
+    <text x="20" y="220"><tspan fill="#f38ba8">*</tspan> <tspan fill="#f9e2af">4c0b2e8</tspan> feat: initial project structure</text>
+    <text x="20" y="242"><tspan fill="#f38ba8">*</tspan> <tspan fill="#f9e2af">1e7f6a0</tspan> Initial commit</text>
+  </g>
+</svg>

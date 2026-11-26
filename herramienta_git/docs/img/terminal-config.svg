@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="15">
+  <rect width="900" height="330" rx="10" fill="#1e1e2e"/>
+  <rect width="900" height="36" rx="10" fill="#313244"/><rect y="26" width="900" height="10" fill="#313244"/>
+  <circle cx="22" cy="18" r="6" fill="#f38ba8"/><circle cx="42" cy="18" r="6" fill="#f9e2af"/><circle cx="62" cy="18" r="6" fill="#a6e3a1"/>
+  <text x="450" y="23" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#bac2de">MINGW64:/c/Users/daniel/proyecto — Git Bash</text>
+  <g fill="#cdd6f4" xml:space="preserve">
+    <text x="20" y="64"><tspan fill="#89b4fa">$</tspan> git --version</text>
+    <text x="20" y="86">git version 2.47.1.windows.1</text>
+    <text x="20" y="108"><tspan fill="#89b4fa">$</tspan> git config --global user.name "Daniel Pérez"</text>
+    <text x="20" y="130"><tspan fill="#89b4fa">$</tspan> git config --global user.email "daniel@ejemplo.com"</text>
+    <text x="20" y="152"><tspan fill="#89b4fa">$</tspan> git config --global init.defaultBranch main</text>
+    <text x="20" y="174"><tspan fill="#89b4fa">$</tspan> git config --global core.editor "code --wait"</text>
+    <text x="20" y="196"><tspan fill="#89b4fa">$</tspan> git config --global --list</text>
+    <text x="20" y="218" fill="#94e2d5">user.name=Daniel Pérez</text>
+    <text x="20" y="240" fill="#94e2d5">user.email=daniel@ejemplo.com</text>
+    <text x="20" y="262" fill="#94e2d5">init.defaultbranch=main</text>
+    <text x="20" y="284" fill="#94e2d5">core.editor=code --wait</text>
+    <text x="20" y="306"><tspan fill="#89b4fa">$</tspan> ▌</text>
+  </g>
+</svg>

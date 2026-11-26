@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+  </defs>
+  <rect width="900" height="330" rx="12" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">Lifecycle of a file in Git</text>
+
+  <rect x="30" y="130" width="160" height="70" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+  <text x="110" y="162" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Untracked</text>
+  <text x="110" y="182" text-anchor="middle" font-size="12" fill="#475569">untracked</text>
+  <rect x="260" y="130" width="160" height="70" rx="10" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="340" y="162" text-anchor="middle" font-size="15" font-weight="700" fill="#312e81">Unmodified</text>
+  <text x="340" y="182" text-anchor="middle" font-size="12" fill="#3730a3">unmodified</text>
+  <rect x="490" y="130" width="160" height="70" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="570" y="162" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">Modified</text>
+  <text x="570" y="182" text-anchor="middle" font-size="12" fill="#991b1b">modified</text>
+  <rect x="720" y="130" width="160" height="70" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="800" y="162" text-anchor="middle" font-size="15" font-weight="700" fill="#14532d">Staged</text>
+  <text x="800" y="182" text-anchor="middle" font-size="12" fill="#166534">staged</text>
+
+  <g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M110,128 C110,50 800,50 800,126"/>
+    <line x1="422" y1="155" x2="486" y2="155"/>
+    <line x1="652" y1="155" x2="716" y2="155"/>
+    <path d="M800,202 C800,290 340,290 340,204"/>
+    <line x1="258" y1="175" x2="194" y2="175"/>
+  </g>
+  <g font-size="12" font-weight="700" fill="#334155" text-anchor="middle">
+    <text x="455" y="62" font-family="Consolas, monospace">git add  (new file)</text>
+    <text x="455" y="146">edit</text>
+    <text x="685" y="146" font-family="Consolas, monospace">git add</text>
+    <text x="570" y="290" font-family="Consolas, monospace">git commit</text>
+    <text x="225" y="196" font-family="Consolas, monospace">git rm</text>
+  </g>
+</svg>

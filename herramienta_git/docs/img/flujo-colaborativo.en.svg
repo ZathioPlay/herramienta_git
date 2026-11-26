@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+  </defs>
+  <rect width="900" height="380" rx="12" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">Collaborative work with a remote repository</text>
+  <rect x="310" y="55" width="280" height="95" rx="14" fill="#1e293b"/>
+  <text x="450" y="92" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">GitHub</text>
+  <text x="450" y="115" text-anchor="middle" font-size="13" fill="#cbd5e1">remote repository "origin"</text>
+  <text x="450" y="134" text-anchor="middle" font-size="12" fill="#94a3b8">shared main branch</text>
+
+  <rect x="40" y="250" width="260" height="95" rx="12" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="170" y="287" text-anchor="middle" font-size="16" font-weight="700" fill="#312e81">Daniel's computer</text>
+  <text x="170" y="310" text-anchor="middle" font-size="13" fill="#3730a3">local repository (clone)</text>
+  <rect x="600" y="250" width="260" height="95" rx="12" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="730" y="287" text-anchor="middle" font-size="16" font-weight="700" fill="#312e81">Pedro's computer</text>
+  <text x="730" y="310" text-anchor="middle" font-size="13" fill="#3730a3">local repository (clone)</text>
+
+  <g stroke-width="2.5" fill="none">
+    <line x1="230" y1="248" x2="340" y2="154" stroke="#16a34a" marker-end="url(#g)"/>
+    <line x1="370" y1="154" x2="260" y2="248" stroke="#2563eb" marker-end="url(#r)"/>
+    <line x1="670" y1="248" x2="560" y2="154" stroke="#16a34a" marker-end="url(#g)"/>
+    <line x1="530" y1="154" x2="640" y2="248" stroke="#2563eb" marker-end="url(#r)"/>
+  </g>
+  <g font-size="13" font-weight="700" font-family="Consolas, monospace">
+    <text x="275" y="195" fill="#16a34a" text-anchor="end">git push</text>
+    <text x="330" y="232" fill="#2563eb">git pull</text>
+    <text x="625" y="195" fill="#16a34a">git push</text>
+    <text x="570" y="232" fill="#2563eb" text-anchor="end">git pull</text>
+  </g>
+  <text x="450" y="370" text-anchor="middle" font-size="12" fill="#64748b">Before pushing your changes, always pull your teammate's changes first to avoid conflicts.</text>
+</svg>

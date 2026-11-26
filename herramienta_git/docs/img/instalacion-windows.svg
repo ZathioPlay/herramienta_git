@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="900" height="360" rx="12" fill="#ffffff"/>
+  <text x="450" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">Asistente de instalación de Git para Windows</text>
+  <g transform="translate(25,60)">
+    <rect width="200" height="130" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><circle cx="28" cy="28" r="16" fill="#f05033"/><text x="28" y="33" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+    <text x="54" y="33" font-weight="700" fill="#1e293b">Descargar</text><text x="16" y="70" fill="#475569">git-scm.com/download/win</text><text x="16" y="92" fill="#475569">Versión 64-bit Setup</text></g>
+  <g transform="translate(240,60)">
+    <rect width="200" height="130" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><circle cx="28" cy="28" r="16" fill="#f05033"/><text x="28" y="33" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+    <text x="54" y="33" font-weight="700" fill="#1e293b">Licencia y ruta</text><text x="16" y="70" fill="#475569">Aceptar licencia GNU GPL</text><text x="16" y="92" fill="#475569">C:\Program Files\Git</text></g>
+  <g transform="translate(455,60)">
+    <rect width="200" height="130" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><circle cx="28" cy="28" r="16" fill="#f05033"/><text x="28" y="33" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+    <text x="54" y="33" font-weight="700" fill="#1e293b">Componentes</text><text x="16" y="70" fill="#475569">☑ Git Bash Here</text><text x="16" y="92" fill="#475569">☑ Git GUI Here</text><text x="16" y="114" fill="#475569">☑ Git LFS</text></g>
+  <g transform="translate(670,60)">
+    <rect width="205" height="130" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><circle cx="28" cy="28" r="16" fill="#f05033"/><text x="28" y="33" text-anchor="middle" fill="#fff" font-weight="700">4</text>
+    <text x="54" y="33" font-weight="700" fill="#1e293b">Editor por defecto</text><text x="16" y="70" fill="#475569">Visual Studio Code</text><text x="16" y="92" fill="#475569">(o Nano / Notepad++)</text></g>
+  <g transform="translate(25,205)">
+    <rect width="200" height="130" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><circle cx="28" cy="28" r="16" fill="#f05033"/><text x="28" y="33" text-anchor="middle" fill="#fff" font-weight="700">5</text>
+    <text x="54" y="33" font-weight="700" fill="#1e293b">Rama inicial</text><text x="16" y="70" fill="#475569">Override the default</text><text x="16" y="92" fill="#475569">branch name:</text><text x="104" y="92" fill="#1e293b" font-weight="700">main</text></g>
+  <g transform="translate(240,205)">
+    <rect width="200" height="130" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><circle cx="28" cy="28" r="16" fill="#f05033"/><text x="28" y="33" text-anchor="middle" fill="#fff" font-weight="700">6</text>
+    <text x="54" y="33" font-weight="700" fill="#1e293b">Variable PATH</text><text x="16" y="70" fill="#475569">Git from the command</text><text x="16" y="92" fill="#475569">line and 3rd-party</text><text x="16" y="114" fill="#16a34a" font-weight="700">(Recomendado)</text></g>
+  <g transform="translate(455,205)">
+    <rect width="200" height="130" rx="10" fill="#f8fafc" stroke="#cbd5e1"/><circle cx="28" cy="28" r="16" fill="#f05033"/><text x="28" y="33" text-anchor="middle" fill="#fff" font-weight="700">7</text>
+    <text x="54" y="33" font-weight="700" fill="#1e293b">Opciones extra</text><text x="16" y="70" fill="#475569">OpenSSH incluido</text><text x="16" y="92" fill="#475569">Checkout Windows-style,</text><text x="16" y="114" fill="#475569">commit Unix-style</text></g>
+  <g transform="translate(670,205)">
+    <rect width="205" height="130" rx="10" fill="#ecfdf5" stroke="#16a34a"/><circle cx="28" cy="28" r="16" fill="#16a34a"/><text x="28" y="33" text-anchor="middle" fill="#fff" font-weight="700">8</text>
+    <text x="54" y="33" font-weight="700" fill="#14532d">Instalar y verificar</text><text x="16" y="70" fill="#166534">Abrir Git Bash y ejecutar:</text><text x="16" y="96" fill="#14532d" font-family="Consolas, monospace" font-weight="700">git --version</text></g>
+</svg>

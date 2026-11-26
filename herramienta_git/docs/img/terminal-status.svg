@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="15">
+  <rect width="900" height="330" rx="10" fill="#1e1e2e"/>
+  <rect width="900" height="36" rx="10" fill="#313244"/><rect y="26" width="900" height="10" fill="#313244"/>
+  <circle cx="22" cy="18" r="6" fill="#f38ba8"/><circle cx="42" cy="18" r="6" fill="#f9e2af"/><circle cx="62" cy="18" r="6" fill="#a6e3a1"/>
+  <text x="450" y="23" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#bac2de">MINGW64:/c/Users/daniel/proyecto — Git Bash</text>
+  <g fill="#cdd6f4" xml:space="preserve">
+    <text x="20" y="64"><tspan fill="#89b4fa">$</tspan> git status</text>
+    <text x="20" y="86">On branch main</text>
+    <text x="20" y="108">Changes to be committed:</text>
+    <text x="20" y="130" fill="#7f849c">  (use "git restore --staged &lt;file&gt;..." to unstage)</text>
+    <text x="20" y="152" fill="#a6e3a1">        new file:   docs/uso.md</text>
+    <text x="20" y="182">Changes not staged for commit:</text>
+    <text x="20" y="204" fill="#7f849c">  (use "git add &lt;file&gt;..." to update what will be committed)</text>
+    <text x="20" y="226" fill="#f38ba8">        modified:   mkdocs.yml</text>
+    <text x="20" y="256">Untracked files:</text>
+    <text x="20" y="278" fill="#7f849c">  (use "git add &lt;file&gt;..." to include in what will be committed)</text>
+    <text x="20" y="300" fill="#f38ba8">        docs/img/</text>
+  </g>
+</svg>

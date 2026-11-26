@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+  </defs>
+  <rect width="900" height="360" rx="12" fill="#ffffff"/>
+  <text x="450" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">Flujo de trabajo en Git</text>
+  <rect x="15" y="55" width="650" height="215" rx="10" fill="none" stroke="#94a3b8" stroke-dasharray="6 5"/>
+  <text x="30" y="75" font-size="13" fill="#64748b">Tu equipo (local)</text>
+  <rect x="705" y="55" width="180" height="215" rx="10" fill="none" stroke="#94a3b8" stroke-dasharray="6 5"/>
+  <text x="720" y="75" font-size="13" fill="#64748b">Nube</text>
+
+  <rect x="30" y="105" width="160" height="120" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="110" y="148" text-anchor="middle" font-size="15" font-weight="700" fill="#78350f">Directorio</text>
+  <text x="110" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#78350f">de trabajo</text>
+  <text x="110" y="192" text-anchor="middle" font-size="12" fill="#92400e">Working Directory</text>
+
+  <rect x="260" y="105" width="160" height="120" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="340" y="148" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">Área de</text>
+  <text x="340" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">preparación</text>
+  <text x="340" y="192" text-anchor="middle" font-size="12" fill="#1e40af">Staging Area / Index</text>
+
+  <rect x="490" y="105" width="160" height="120" rx="10" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="570" y="148" text-anchor="middle" font-size="15" font-weight="700" fill="#312e81">Repositorio</text>
+  <text x="570" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#312e81">local</text>
+  <text x="570" y="192" text-anchor="middle" font-size="12" fill="#3730a3">carpeta .git</text>
+
+  <rect x="720" y="105" width="150" height="120" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="795" y="148" text-anchor="middle" font-size="15" font-weight="700" fill="#14532d">Repositorio</text>
+  <text x="795" y="168" text-anchor="middle" font-size="15" font-weight="700" fill="#14532d">remoto</text>
+  <text x="795" y="192" text-anchor="middle" font-size="12" fill="#166534">GitHub (origin)</text>
+
+  <g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)">
+    <line x1="192" y1="140" x2="256" y2="140"/>
+    <line x1="422" y1="140" x2="486" y2="140"/>
+    <line x1="652" y1="140" x2="716" y2="140"/>
+  </g>
+  <g font-size="12" font-weight="700" fill="#334155" text-anchor="middle" font-family="Consolas, monospace">
+    <text x="225" y="132">git add</text>
+    <text x="455" y="132">git commit</text>
+    <text x="685" y="132">git push</text>
+  </g>
+  <g stroke="#b91c1c" stroke-width="2" fill="none" marker-end="url(#b)">
+    <line x1="258" y1="195" x2="194" y2="195"/>
+    <line x1="718" y1="195" x2="654" y2="195"/>
+    <path d="M795,227 L795,305 L110,305 L110,229"/>
+  </g>
+  <g font-size="12" font-weight="700" fill="#b91c1c" text-anchor="middle" font-family="Consolas, monospace">
+    <text x="225" y="214">git restore</text>
+    <text x="685" y="214">git fetch</text>
+    <text x="452" y="325">git pull  (fetch + merge)</text>
+  </g>
+</svg>

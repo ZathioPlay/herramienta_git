@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="900" height="320" rx="12" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">Branches: create, work in parallel and merge</text>
+  <g stroke-width="4" fill="none">
+    <line x1="80" y1="220" x2="760" y2="220" stroke="#4f46e5"/>
+    <path d="M200,220 C250,220 270,110 320,110 L480,110 C560,110 620,220 680,220" stroke="#16a34a"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="3">
+    <circle cx="80" cy="220" r="18" fill="#4f46e5"/>
+    <circle cx="200" cy="220" r="18" fill="#4f46e5"/>
+    <circle cx="380" cy="220" r="18" fill="#4f46e5"/>
+    <circle cx="680" cy="220" r="22" fill="#7c3aed"/>
+    <circle cx="320" cy="110" r="18" fill="#16a34a"/>
+    <circle cx="480" cy="110" r="18" fill="#16a34a"/>
+  </g>
+  <g font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <text x="80" y="225">C1</text><text x="200" y="225">C2</text><text x="380" y="225">C3</text>
+    <text x="680" y="225">M</text><text x="320" y="115">F1</text><text x="480" y="115">F2</text>
+  </g>
+  <rect x="760" y="206" width="70" height="28" rx="6" fill="#4f46e5"/>
+  <text x="795" y="225" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">main</text>
+  <rect x="760" y="242" width="70" height="26" rx="6" fill="#f59e0b"/>
+  <text x="795" y="260" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">HEAD</text>
+  <rect x="510" y="72" width="130" height="28" rx="6" fill="#16a34a"/>
+  <text x="575" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">feature/login</text>
+  <g font-size="12" fill="#334155" font-family="Consolas, monospace">
+    <text x="90" y="95">git switch -c feature/login</text>
+    <text x="560" y="295">git merge feature/login</text>
+  </g>
+  <g font-size="12" fill="#64748b" text-anchor="middle">
+    <text x="140" y="265">commits on main</text>
+    <text x="400" y="150">commits on the branch</text>
+    <text x="680" y="185">merge commit</text>
+  </g>
+</svg>
