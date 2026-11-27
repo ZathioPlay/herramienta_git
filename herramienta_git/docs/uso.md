@@ -26,6 +26,17 @@ Hay dos formas de empezar a trabajar con Git:
     git clone git@github.com:usuario/mi-proyecto.git
     cd mi-proyecto
     ```
+=== ""
+
+    Convierte una carpeta normal en un repositorio de Git:
+
+    ```bash
+    mkdir mi-proyecto
+    cd mi-proyecto
+    git init
+    ```
+
+    Se crea la carpeta oculta `.git`, donde se guardará todo el historial.
 
 ## 2. Guardar cambios: `status`, `add` y `commit`
 
