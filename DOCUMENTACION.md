@@ -23,9 +23,9 @@ herramienta_git/
 ├── mkdocs.yml              ← configuración de todo el sitio
 ├── .gitignore              ← archivos que Git no debe guardar
 ├── hooks/
-│   └── documentacion.py    ← mete este documento en la web
+│   └── documentacion.py    ← mete este documento en la web (Generado por IA)
 ├── scripts/
-│   └── generar_capturas.py ← genera las capturas de código de este documento
+│   └── generar_capturas.py ← genera las capturas de código de este documento (Generado por IA)
 └── docs/                   ← contenido del sitio
     ├── es/                 ← páginas en español (idioma por defecto)
     │   ├── index.md
