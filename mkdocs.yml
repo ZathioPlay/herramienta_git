@@ -1,6 +1,14 @@
-﻿site_name: Guía Técnica de Git y Control de Versiones
+site_name: Guía Técnica de Git y Control de Versiones
 site_author: Daniel Pérez y Pedro Smith
-site_description: Manual práctico de instalación, flujo de trabajo colaborativo y comandos esenciales de Git.ux.
+site_description: Manual práctico de instalación, flujo de trabajo colaborativo y comandos esenciales de Git.
+
+# Mostrar DOCUMENTACION.md (de la raíz) como página de la web
+hooks:
+  - hooks/documentacion.py
+
+# Recargar la web también al editar la documentación de la raíz
+watch:
+  - DOCUMENTACION.md
 
 theme:
   name: material
@@ -22,6 +30,9 @@ theme:
     - search.suggest
     - search.highlight
     - content.code.copy
+    - content.tabs.link
+    - navigation.footer
+    - navigation.top
 
 nav:
   - Inicio: index.md
@@ -29,6 +40,46 @@ nav:
   - Instalación y Requisitos: instalacion.md
   - Uso y Funcionamiento: uso.md
   - Conclusiones: conclusiones.md
+  - Documentación técnica: documentacion.md
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: folder
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: es
+          default: true
+          name: Español
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: Git and Version Control Technical Guide
+          site_description: Practical manual covering installation, collaborative workflow and essential Git commands.
+          theme:
+            palette:
+              - scheme: default
+                primary: indigo
+                accent: blue
+                toggle:
+                  icon: material/brightness-7
+                  name: Switch to dark mode
+              - scheme: slate
+                primary: indigo
+                accent: blue
+                toggle:
+                  icon: material/brightness-4
+                  name: Switch to light mode
+          nav_translations:
+            Inicio: Home
+            Introducción: Introduction
+            Instalación y Requisitos: Installation and Requirements
+            Uso y Funcionamiento: Usage and Operation
+            Conclusiones: Conclusions
+            Documentación técnica: Technical documentation
 
 markdown_extensions:
   - admonition
@@ -37,6 +88,12 @@ markdown_extensions:
   - pymdownx.tabbed:
       alternate_style: true
   - attr_list
+  - tables
+  - md_in_html
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
