@@ -24,8 +24,6 @@ herramienta_git/
 ├── .gitignore              ← archivos que Git no debe guardar
 ├── hooks/
 │   └── documentacion.py    ← mete este documento en la web (Generado por IA)
-├── scripts/
-│   └── generar_capturas.py ← genera las capturas de código de este documento (Generado por IA)
 └── docs/                   ← contenido del sitio
     ├── es/                 ← páginas en español (idioma por defecto)
     │   ├── index.md
@@ -38,7 +36,7 @@ herramienta_git/
     │   ├── index.md … conclusiones.md
     │   └── img/            ← imágenes con el texto en inglés
     └── img/                ← imágenes con el texto en español
-        └── codigo/         ← capturas de código de este documento
+        └── codigo/         ← capturas de pantalla de este documento
 ```
 
 **Por qué esta estructura:**
@@ -96,7 +94,7 @@ Es el tema visual del sitio (`theme: name: material`). Se eligió porque es el t
 
 Así queda esta parte en `mkdocs.yml`:
 
-![Configuración del tema en mkdocs.yml](docs/img/codigo/mkdocs-tema.svg)
+![Configuración del tema en mkdocs.yml](docs/img/codigo/mkdocs-tema.png)
 
 ### 3.5 Plugin `mkdocs-static-i18n` (idiomas)
 
@@ -111,7 +109,7 @@ Es el plugin que permite tener el sitio en **español e inglés**. Se configuró
 | `nav_translations` | Traduce los títulos del menú lateral ("Inicio" → "Home", etc.). |
 | `site_name`, `site_description` y `palette` dentro de `en` | El título, la descripción y los textos del botón de modo oscuro salen en inglés en la versión inglesa. |
 
-![Configuración del plugin de idiomas en mkdocs.yml](docs/img/codigo/mkdocs-idiomas.svg)
+![Configuración del plugin de idiomas en mkdocs.yml](docs/img/codigo/mkdocs-idiomas.png)
 
 La versión en español se publica en la raíz del sitio y la inglesa en `/en/`.
 
@@ -135,11 +133,11 @@ Markdown básico se queda corto para una guía técnica. Estas extensiones añad
 | `attr_list` | Añade clases a elementos; con ella el enlace "Comenzar con la Introducción" se ve como un botón. | `{ .md-button .md-button--primary }` |
 | `md_in_html` | Permite escribir Markdown dentro de etiquetas HTML. | |
 
-![Extensiones de Markdown en mkdocs.yml](docs/img/codigo/mkdocs-extensiones.svg)
+![Extensiones de Markdown en mkdocs.yml](docs/img/codigo/mkdocs-extensiones.png)
 
 Por ejemplo, así se escriben las pestañas de Linux y macOS en la página de instalación. Cada `===` abre una pestaña y todo lo que va con sangría debajo es su contenido:
 
-![Pestañas por sistema operativo en instalacion.md](docs/img/codigo/pagina-pestanas.svg)
+![Pestañas por sistema operativo en instalacion.md](docs/img/codigo/pagina-pestanas.png)
 
 ### 3.7 Hook: este documento dentro de la web
 
@@ -151,7 +149,9 @@ MkDocs solo publica lo que hay dentro de `docs/`, y este archivo está en la ra�
 
 Así solo hay **una copia** de la documentación y la web nunca se queda desactualizada.
 
-![Código del hook que inserta la documentación en la web](docs/img/codigo/hook-documentacion.svg)
+**Este hook se ha generado con inteligencia artificial** (Claude Code).
+
+![Código del hook que inserta la documentación en la web](docs/img/codigo/hook-documentacion.png)
 
 En `mkdocs.yml` se activa con `hooks: [hooks/documentacion.py]`. Además, la opción `watch: [DOCUMENTACION.md]` hace que `mkdocs serve` recargue la web también cuando se edita este archivo, aunque esté fuera de `docs/`.
 
@@ -202,7 +202,7 @@ El navegador lee esas instrucciones y dibuja la imagen al mostrar la página. Es
 
 Este es el comienzo del archivo real:
 
-![Código SVG real de ramas.svg](docs/img/codigo/svg-ramas.svg)
+![Código SVG real de ramas.svg](docs/img/codigo/svg-ramas.png)
 
 Y esta es la imagen que dibuja el navegador a partir de ese código:
 
@@ -237,21 +237,14 @@ Con la sintaxis normal de imágenes de Markdown:
 
 El texto entre corchetes es el **texto alternativo**: lo leen los lectores de pantalla para personas con discapacidad visual y se muestra si la imagen no carga. En cada idioma está escrito en su idioma.
 
-### 4.5 Las capturas de código de este documento
+### 4.5 Las capturas de pantalla de este documento
 
-Las capturas de código de este documento (las ventanas oscuras con código de colores) **no** están hechas con IA ni con capturas de pantalla. Las genera el script `scripts/generar_capturas.py`:
+Las capturas de código y de la terminal de este documento son **capturas de pantalla reales** en formato PNG. Las hizo el asistente de IA Claude Code en el ordenador del proyecto:
 
-1. Lee las líneas reales de cada archivo (`mkdocs.yml`, `instalacion.md`, `ramas.svg`…). En `mkdocs.yml` busca cada bloque por su nombre (`theme`, `plugins`…), así que sigue funcionando aunque cambien los números de línea.
-2. Colorea el código con **Pygments**, la misma librería que usa MkDocs para colorear los bloques de código, con los colores del tema oscuro de VS Code.
-3. Dibuja cada captura como un SVG con aspecto de ventana de editor, con los números de línea a la izquierda.
+- **Código:** abrió cada archivo en Visual Studio Code, con un perfil limpio (sin extensiones), y capturó solo esa ventana.
+- **Terminal (sección 5):** ejecutó `mkdocs serve` en una consola y capturó la ventana. Se ocultó el aviso de Material for MkDocs sobre MkDocs 2 con la variable `NO_MKDOCS_2_WARNING=1`.
 
-Así las capturas siempre coinciden con el código de verdad. Si el código cambia, basta con volver a generarlas:
-
-```bash
-python scripts/generar_capturas.py
-```
-
-La captura de la terminal (sección 5) reproduce la salida real de `mkdocs serve`, quitando las líneas menos importantes y acortando la ruta de la carpeta.
+Aquí se usa PNG y no SVG porque una captura de pantalla está hecha de píxeles. A cambio, **no se actualizan solas**: si cambia el código, hay que repetirlas y guardarlas con el mismo nombre en `docs/img/codigo/`.
 
 ---
 
@@ -269,7 +262,9 @@ pip install mkdocs-material mkdocs-static-i18n
 mkdocs serve
 ```
 
-![Salida de mkdocs serve en la terminal](docs/img/codigo/terminal-mkdocs-serve.svg)
+![Salida de mkdocs serve en la terminal](docs/img/codigo/terminal-mkdocs-serve.png)
+
+En la captura se usa `python -m mkdocs serve`, que hace lo mismo y funciona aunque `mkdocs` no esté en el `PATH`.
 
 Se abre en <http://127.0.0.1:8000> y se recarga sola al guardar un archivo. La versión inglesa está en <http://127.0.0.1:8000/en/>.
 
